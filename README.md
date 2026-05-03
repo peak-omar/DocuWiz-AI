@@ -21,7 +21,7 @@ Welcome to **DocuWiz AI**, an advanced document intelligence application designe
 ## Installation
 1. Clone the repository:
     ```bash
-    git clone https://github.com/MGJillaniMughal/DocuWiz-AI.git
+    git clone https://github.com/peak-omar/DocuWiz-AI.git
     cd DocuWiz-AI
     ```
 2. Create and activate a virtual environment:
@@ -57,17 +57,7 @@ Welcome to **DocuWiz AI**, an advanced document intelligence application designe
 ## Contributing
 Contributions are welcome! Please open an issue or submit a pull request for any improvements or bug fixes.
 
-## License
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
-## Contact
-**Muhammad Ghulam Jillani**
-- **Email**: [m.g.jillani123@gmail.com](mailto:m.g.jillani123@gmail.com)
-- **LinkedIn**: [linkedin.com/in/jillanisofttech](https://linkedin.com/in/jillanisofttech)
-- **GitHub**: [github.com/MGJillaniMughal](https://github.com/MGJillaniMughal)
-- **Website**: [mgjillanimughal.github.io](https://mgjillanimughal.github.io)
-- **Kaggle**: [kaggle.com/jillanisofttech](https://kaggle.com/jillanisofttech)
-- **Medium**: [jillanisofttech.medium.com](https://jillanisofttech.medium.com)
-- **Calendly**: [calendly.com/jillanisofttech/30mins](https://calendly.com/jillanisofttech/30mins)
+
 
 Feel free to reach out if you have any questions or collaboration ideas!
